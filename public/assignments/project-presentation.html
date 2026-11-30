@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Project presentation instructions for BME 603/606">
+  <title>Project Presentation | BME 603/606</title>
+  <style>
+    :root { --navy:#073b68; --navy-dark:#052946; --teal:#1e9a98; --red:#df001b; --ink:#17222d; --muted:#60707d; --paper:#fbfcfc; --line:#d9e2e7; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.68 "Red Hat Text",system-ui,sans-serif; }
+    h1,h2 { font-family:"Red Hat Display",system-ui,sans-serif; color:var(--navy-dark); line-height:1.18; }
+    h1 { font-size:clamp(38px,6vw,64px); letter-spacing:-.035em; margin:0 0 18px; }
+    h2 { font-size:32px; margin:0 0 14px; }
+    a { color:var(--navy); text-underline-offset:3px; }
+    a:hover { color:var(--red); }
+    a:focus-visible { outline:3px solid var(--teal); outline-offset:3px; }
+    header { border-bottom:1px solid var(--line); background:#fff; }
+    .header-inner { max-width:1040px; padding:17px 26px; margin:auto; display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
+    .brand { font-family:"Red Hat Display",system-ui,sans-serif; font-weight:700; font-size:19px; color:var(--navy-dark); text-decoration:none; }
+    .back { font-size:14px; font-weight:600; }
+    main { max-width:1040px; padding:0 26px 88px; margin:auto; }
+    .hero { padding:64px 0 48px; border-bottom:5px solid var(--navy); }
+    .eyebrow { color:var(--red); font-weight:700; font-size:13px; text-transform:uppercase; letter-spacing:.12em; margin:0 0 16px; }
+    .lede { color:#526370; font-size:19px; max-width:780px; margin:0; }
+    section { padding:35px 0 10px; scroll-margin-top:24px; }
+    p { margin:0 0 14px; }
+    .problem { background:white; border:1px solid var(--line); padding:26px 30px; margin:25px 0; break-inside:avoid; }
+    .problem ol { padding-left:1.55em; margin:12px 0; }
+    .problem li { padding-left:.25em; margin:10px 0; }
+    .upload { display:inline-block; background:var(--navy); color:white; padding:10px 16px; font-weight:700; text-decoration:none; }
+    .upload:hover { background:var(--navy-dark); color:white; text-decoration:underline; }
+    .rubric { width:100%; border-collapse:collapse; border:1px solid var(--line); background:white; margin:16px 0; }
+    .rubric th, .rubric td { padding:10px clamp(8px, 2vw, 15px); text-align:left; vertical-align:top; overflow-wrap:anywhere; }
+    .rubric thead { background:var(--navy); color:white; }
+    .rubric tbody th { width:28%; color:var(--navy-dark); }
+    .rubric tbody tr { border-top:1px solid var(--line); }
+    .rubric tbody tr:nth-child(even) { background:#f5fafa; }
+    footer { border-top:1px solid var(--line); padding:25px; text-align:center; font-size:13px; color:var(--muted); }
+    @media(max-width:600px) { .hero{padding:46px 0 35px} .problem{padding:20px} h2{font-size:28px} }
+    @media print { body{background:white} main{padding-bottom:10px} .back{display:none} a{color:inherit} .problem{break-inside:avoid} .hero{padding-top:28px} }
+  </style>
+</head>
+<body>
+  <header><div class="header-inner"><a class="brand" href="https://bio-modeling-uw-madison-f26.github.io/">BME 603/606</a><a class="back" href="https://bio-modeling-uw-madison-f26.github.io/">Course Website</a></div></header>
+  <main>
+    <div class="hero">
+      <p class="eyebrow">Computational Methods for Biological Modeling &amp; Simulation · Fall 2026</p>
+      <h1>Project Presentation</h1>
+      <p class="lede">Each team has <strong>eight minutes</strong> for the full presentation, followed by <strong>two minutes for questions</strong>.</p>
+    </div>
+
+    <section id="submission">
+      <h2>Upload your presentation</h2>
+      <p>Upload your team’s presentation by <strong><time datetime="2026-12-09T11:59:00-06:00">11:59 a.m. Central Time on Wednesday, December 9, 2026</time></strong>.</p>
+      <a class="upload" href="https://go.wisc.edu/012dc9">Upload project presentation</a>
+    </section>
+
+    <section id="presentation">
+      <h2>Organize your presentation</h2>
+      <p>One team member may present, or all team members may present together. In either case, keep the full presentation to eight minutes.</p>
+      <div class="problem">
+        <ol>
+          <li><strong>Title slide and introductions.</strong> Include the names of all team members on the title slide. Begin by briefly introducing your team.</li>
+          <li><strong>Project problem.</strong> Introduce the problem your project tackles and state the question you are trying to answer.</li>
+          <li><strong>Dataset or simulation framework.</strong> Describe the dataset you are using or the simulation framework you are working with.</li>
+          <li><strong>Methods.</strong> Explain your approach and connect the methods you are using to concepts we covered in class.</li>
+          <li><strong>Preliminary results.</strong> End by presenting what you have found so far. Preliminary results are expected at this stage. Present your final results in the final report.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="rubric">
+      <h2 id="rubric-heading">Grading rubric</h2>
+      <p>Each criterion is worth up to 3 points, for a total of 15 points.</p>
+      <table class="rubric" aria-labelledby="rubric-heading">
+        <thead>
+          <tr><th scope="col">Criterion</th><th scope="col">Description</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Clarity and delivery</th><td>Introduce the team, state the project question clearly, and explain the approach in a logical order. Use readable slides and finish within eight minutes.</td></tr>
+          <tr><th scope="row">Related work and citations</th><td>Explain how relevant prior work informs the project. Cite the papers you draw on and credit borrowed images and figures on the slides where they appear. Provide enough information to identify each source.</td></tr>
+          <tr><th scope="row">Dataset or simulation framework</th><td>Describe the data and their source, or explain how the simulation is set up. Explain how the data or simulation relate to the project question.</td></tr>
+          <tr><th scope="row">Approach</th><td>Explain what you did and why the approach fits the question. Identify relevant concepts from class and explain how you applied them.</td></tr>
+          <tr><th scope="row">Interpretability and limitations</th><td>Show your preliminary findings and explain what they suggest about the project question. Identify what remains uncertain or still needs to be tested.</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Scoring for each criterion.</strong> 3 = meets expectations, 2 = partially meets expectations, 1 = minimal evidence, 0 = absent.</p>
+    </section>
+  </main>
+  <footer>BME 603/606 · Computational Methods for Biological Modeling &amp; Simulation · Fall 2026</footer>
+</body>
+</html>
