@@ -280,7 +280,7 @@ export default function Home() {
               <div>
                 <h3>Final Report</h3>
               </div>
-              <span className="status">Coming soon</span>
+              <span className="status">Due Dec 16, 2026</span>
             </article>
           </div>
         </section>

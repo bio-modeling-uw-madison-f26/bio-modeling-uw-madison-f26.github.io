@@ -150,7 +150,7 @@ export const meetings: Meeting[] = [
   { date: "Mon, Nov 23", topic: "Cellular Potts Model", topicLinks: [{ label: "PDF", url: "https://drive.google.com/file/d/1YKn-mMhBJVJ7rHavQRmHaVihVTtbWTEK/view?usp=sharing" }, { label: "PPT", url: "https://docs.google.com/presentation/d/1VcD7hYeMmSfAXIr1rsA-1027QKeEhzyD/edit?usp=sharing&ouid=116154183097190571698&rtpof=true&sd=true" }], notes: [{ label: "Getting Started with Morpheus", url: "https://morpheus.gitlab.io/courses/getting-started/" }, { label: "Artistoo (Artificial Tissue Toolbox)", url: "https://artistoo.net/explorables.html" }], activities: [{ label: "In-class Exercise", url: "https://morpheus.gitlab.io/model/m0021/" }] },
   { date: "Wed, Nov 25", topic: "In Class Project Work", fullRow: true },
   { date: "Mon, Nov 30", topic: "In Class Project Work", fullRow: true },
-  { date: "Wed, Dec 2", topic: "Epidemic Models" },
+  { date: "Wed, Dec 2", topic: "SBML Models", activities: [{ label: "Importing SBML Models in Morpheus", url: "https://morpheus.gitlab.io/courses/sbml-import/" }] },
   { date: "Mon, Dec 7", topic: "Active Network Models", activities: [{ label: "Quiz 4", url: "" }] },
   { date: "Wed, Dec 9", topic: "Project Presentations", fullRow: true },
 ];
@@ -186,10 +186,10 @@ export const assignments = [
     url: "/assignments/assignment3.html",
   },
   {
-    title: "Assignment 4: Quorum Sensing",
+    title: "Assignment 4: Viral Dynamics",
     releaseDate: "November 25, 2026",
-    description:
-      "Assignment materials and submission details will be posted here when released.",
+    description: "",
+    dueDate: "Due Dec 16, 2026",
     url: "",
   },
 ];
