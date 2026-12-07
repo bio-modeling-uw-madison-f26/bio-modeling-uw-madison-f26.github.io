@@ -151,7 +151,7 @@ export const meetings: Meeting[] = [
   { date: "Wed, Nov 25", topic: "In Class Project Work", fullRow: true },
   { date: "Mon, Nov 30", topic: "In Class Project Work", fullRow: true },
   { date: "Wed, Dec 2", topic: "SBML Models", activities: [{ label: "Importing SBML Models in Morpheus", url: "https://morpheus.gitlab.io/courses/sbml-import/" }] },
-  { date: "Mon, Dec 7", topic: "Infectious Disease Modeling", activities: [{ label: "Quiz 4", url: "" }] },
+  { date: "Mon, Dec 7", topic: "Infectious Disease Modeling", activities: [{ label: "Quiz 4", url: "/assignments/quiz-4.html" }] },
   { date: "Wed, Dec 9", topic: "Project Presentations", fullRow: true },
 ];
 

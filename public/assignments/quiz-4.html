@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="BME 603/606 Quiz 4"><title>Quiz 4</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&family=Red+Hat+Text:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+    :root { --navy:#073b68; --navy-dark:#052946; --teal:#1e9a98; --red:#df001b; --ink:#17222d; --muted:#60707d; --paper:#fbfcfc; --line:#d9e2e7; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.68 "Red Hat Text",system-ui,sans-serif; }
+    h1,h2,h3 { font-family:"Red Hat Display",system-ui,sans-serif; color:var(--navy-dark); line-height:1.18; }
+    h1 { font-size:clamp(38px,6vw,64px); letter-spacing:-.035em; margin:0 0 18px; }
+    h2 { font-size:32px; margin:0 0 14px; }
+    h3 { font-size:26px; margin:0 0 15px; }
+    a { color:var(--navy); text-underline-offset:3px; }
+    a:hover { color:var(--red); }
+    a:focus-visible { outline:3px solid var(--teal); outline-offset:3px; }
+    header { border-bottom:1px solid var(--line); background:#fff; }
+    .header-inner { max-width:1040px; padding:17px 26px; margin:auto; display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
+    .brand { font-family:"Red Hat Display",system-ui,sans-serif; font-weight:700; font-size:19px; color:var(--navy-dark); text-decoration:none; }
+    .back { font-size:14px; font-weight:600; }
+    main { max-width:1040px; padding:0 26px 88px; margin:auto; }
+    .hero { padding:64px 0 48px; border-bottom:5px solid var(--navy); }
+    .eyebrow { color:var(--red); font-weight:700; font-size:13px; text-transform:uppercase; letter-spacing:.12em; margin:0 0 16px; }
+    .lede { color:#526370; font-size:19px; max-width:780px; margin:0; }
+    section { padding:35px 0 10px; scroll-margin-top:24px; }
+    p { margin:0 0 14px; }
+    .intro { max-width:100%; }
+    .problem { background:white; border:1px solid var(--line); padding:26px 30px; margin:25px 0; break-inside:avoid; }
+    .problem ol { padding-left:1.55em; margin:12px 0; }
+    .problem li { padding-left:.25em; margin:10px 0; }
+    .formula { background:#f2f6f8; border:1px solid var(--line); padding:12px 16px; margin:15px 0; overflow-x:auto; font-size:1.06rem; white-space:nowrap; }
+    .table-wrap { max-width:680px; overflow-x:auto; border:1px solid var(--line); margin:17px auto; }
+    table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+    th,td { padding:9px 15px; border-bottom:1px solid var(--line); text-align:right; }
+    th:first-child,td:first-child { text-align:left; }
+    thead { background:var(--navy); color:white; }
+    tbody tr:nth-child(even) { background:#f5fafa; }
+    tbody tr:last-child td { border-bottom:0; }
+    .grad { border-top:5px solid var(--navy); margin-top:34px; }
+    .grad .problem { border-left:4px solid var(--navy); }
+    .grad-label { font-family:"Red Hat Display",system-ui,sans-serif; font-weight:700; font-size:22px; color:var(--navy-dark); margin:0 0 10px; }
+    .hint { border-left:4px solid var(--teal); background:#edf8f7; padding:13px 17px; margin:17px 0; }
+    .hint p:last-child { margin-bottom:0; }
+    footer { border-top:1px solid var(--line); padding:25px; text-align:center; font-size:13px; color:var(--muted); }
+    @media(max-width:600px) { .hero{padding:46px 0 35px} .problem{padding:20px} h2{font-size:28px} h3{font-size:22px} }
+    @media print { body{background:white} main{padding-bottom:10px} .back{display:none} a{color:inherit} .problem{break-inside:avoid} .hero{padding-top:28px} }
+  
+    pre { background:#f2f6f8; border:1px solid var(--line); padding:18px 20px; overflow-x:auto; line-height:1.5; font-size:13px; tab-size:4; margin:18px 0; }
+    code { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.9em; }
+    pre code { font-size:inherit; }
+    .steps { display:flex; flex-wrap:wrap; gap:10px; padding:18px 0 0; }
+    .steps a { background:white; border:1px solid var(--line); padding:6px 13px; font-size:14px; text-decoration:none; }
+    .table-wrap { max-width:100%; }
+    .settings th,.settings td { text-align:left; }
+    h4 { font-size:18px; color:var(--navy-dark); margin:22px 0 10px; }
+    .caption { color:var(--muted); font-size:14px; }
+    .references { font-size:14px; }
+    @media print { pre { white-space:pre-wrap; overflow-wrap:anywhere; font-size:10px; } .problem { break-inside:auto; } h2,h3,h4 { break-after:avoid; } .steps { display:none; } }
+    caption { color:var(--navy-dark); font-weight:700; padding:9px 15px; text-align:left; background:white; }
+</style></head>
+<body>
+<header><div class="header-inner"><a class="brand" href="https://bio-modeling-uw-madison-f26.github.io/">BME 603/606</a><a class="back" href="https://bio-modeling-uw-madison-f26.github.io/">Course Website</a></div></header>
+<main>
+<div class="hero">
+<p class="eyebrow">Computational Methods for Biological Modeling &amp; Simulation · Fall 2026</p>
+<h1>Quiz 4</h1>
+<p class="lede">Work in pairs or groups of three. First, create your group using the <a href="https://classroom50.org/bio-modeling-uw-madison-f26/computational-methods-bme/assignments/quiz-4/accept">Classroom 50 invite for Quiz 4</a>. Only one student per group needs to submit.</p>
+<nav class="steps" aria-label="Quiz sections">
+<a href="#model">Model overview</a><a href="#setup">Simulation setup</a><a href="#results">Plots and questions</a><a href="#graduate">Graduate component</a><a href="#submission">Submission</a>
+</nav>
+</div>
+<section id="model">
+<h2>What you will model</h2>
+<p>In this quiz, you will study viral dynamics by tracking how cell populations move through the stages of infection. In a well-mixed SIR model, the population counts describe the system. In a spatial model, two cells can experience different levels of exposure depending on their locations. In Morpheus, you will model a viral load field that tracks virus concentration in the extracellular domain. Resting cells can become infected through exposure to the field. Infected cells that become infectious add virus to the field.</p>
+<div class="table-wrap"><table class="settings">
+<thead><tr><th scope="col">State</th><th scope="col">Description</th></tr></thead>
+<tbody>
+<tr><th scope="row">Resting (S)</th><td>Uninfected and susceptible. Sufficient local exposure can transition a cell into the infected state.</td></tr>
+<tr><th scope="row">Primed (E)</th><td>Infected but not yet infectious. The cell spends time in this state before it begins contributing to spread.</td></tr>
+<tr><th scope="row">Emitting (I)</th><td>Infectious. The cell adds viral load to the extracellular field. Virus can then reach and infect nearby cells.</td></tr>
+<tr><th scope="row">Refractory (R)</th><td>The cell stops transmitting the virus and remains in the tissue.</td></tr>
+</tbody>
+</table></div>
+<p>This quiz is based on the <a href="https://morpheus.gitlab.io/model/m6296/">Morpheus Human Airway Infection model (M6296)</a>. You can use it as a reference for setting simulation parameters, initializing cell states, and tracking viral concentrations, or you can start from scratch.</p>
+</section>
+
+<section id="setup">
+<h2>1. Set up the simulation</h2>
+<div class="table-wrap"><table class="settings">
+<tbody>
+<tr><th scope="row">Initialization</th><td>The simulation domain is a 184 × 184 square lattice. Place 256 cells as 10 × 10 squares on a 16 × 16 grid with a pitch of 11 lattice sites. Start four evenly spaced cells in the emitting state and the remaining 252 in the resting state.</td></tr>
+<tr><th scope="row">Cell mechanics</th><td>Use a target area of 100 lattice sites and area constraint strength of 10 for all states. Set cell–cell contact energy to 4 and cell–medium contact energy to 14. Use a connectivity constraint and an aspherity constraint with target 1 and strength 10. Use Monte Carlo temperature 5 and one Monte Carlo step per simulation time unit.</td></tr>
+<tr><th scope="row">Time</th><td>Run for 1,000 Monte Carlo steps.</td></tr>
+<tr><th scope="row">Viral load field</th><td>Call it <code>viral_load</code>. Initialize it to 0.10 everywhere. This is the starting background level. It can change once the simulation begins. Use a diffusion coefficient of 4 and a decay rate of 0.05.</td></tr>
+<tr><th scope="row">Viral load production</th><td>Each lattice site occupied by an emitting cell adds one unit of signal per time unit. The medium and all other cell states contribute nothing.</td></tr>
+</tbody>
+</table></div>
+<h3>Set up the starting grid (5 pts)</h3>
+<p>Under <code>InitCellObjects</code>, use a 10 × 10 <code>Box</code> inside each <code>Arrangement</code>. Set <code>repetitions</code> to the number of copies along each axis and <code>displacements</code> to the spacing between copies. To create a population of resting-state cells, set the spacing between cells to 11 lattice sites. Split the resting grid into rectangular blocks around the four emitting positions so the populations do not overlap. For example, a block with 16 columns and 4 rows uses <code>repetitions="16,4,1"</code> and <code>displacements="11,11,0"</code>.</p>
+<h3>Tracking viral concentration (5 pts)</h3>
+<p>The viral load field stores one concentration value per lattice site. Because a cell occupies multiple lattice sites, average the viral concentration across the sites occupied by that cell to estimate its exposure. A <strong>Mapper</strong> computes this average for each resting cell.</p>
+<ol>
+<li>Under the resting cell type, add a cell <code>Property</code> named <code>local_signal</code> and initialize it to zero.</li>
+<li>Add a <code>Mapper</code> under the same cell type and set its time step to 1. Set the Mapper input to <code>viral_load</code>.</li>
+<li>Set the Mapper output symbol to <code>local_signal</code> and its mapping to <code>average</code>. Morpheus will average the field values over the sites belonging to each resting cell and store the result in that cell's property.</li>
+</ol>
+<h3>Cell state transitions (5 pts)</h3>
+<h4>Resting to primed</h4>
+<p>At each simulation step, a resting cell has a 65% chance of becoming primed if its viral load is high. Here, a high viral load means that <code>local_signal</code>, the average from the Mapper, is at least 0.25.</p>
+<p>Under the resting cell type, add a <code>ChangeCellType</code> rule with <code>primed</code> as the destination and a time step of 1. Set its condition to <code>local_signal &gt;= 0.25 and rand_uni(0,1) &lt; 0.65</code>. The first check tests exposure, and the second compares a uniform random draw with the transition probability. If either check fails, the cell stays resting until at least the next step.</p>
+<h4>Record when each cell enters a state</h4>
+<p>Add a <code>Property</code> named <code>state_entered_at</code> to each of the four cell types and initialize it to 0. In each <code>ChangeCellType</code> rule, add a <code>Rule</code> under <code>Triggers</code> that sets <code>state_entered_at</code> to <code>time</code> when the transition occurs. For example, a cell that becomes primed at step 12 has spent 3 steps in that state at step 15. Calculate elapsed time as <code>time - state_entered_at</code>. The four cells that start in the emitting state already have the correct entry time of 0.</p>
+<h4>Primed to emitting to refractory</h4>
+<p>Add the remaining <code>ChangeCellType</code> rules under the primed and emitting cell types. Set each rule's time step to 1 and use the conditions below. The elapsed-time check sets the minimum time a cell spends in its current state. After that minimum, the random draw determines whether it changes state on each step.</p>
+<div class="table-wrap"><table class="settings">
+<thead><tr><th scope="col">Transition</th><th scope="col">Condition</th></tr></thead>
+<tbody>
+<tr><th scope="row">Primed → emitting</th><td><code>time - state_entered_at &gt;= 3 and rand_uni(0,1) &lt; 0.35</code></td></tr>
+<tr><th scope="row">Emitting → refractory</th><td><code>time - state_entered_at &gt;= 10 and rand_uni(0,1) &lt; 0.15</code></td></tr>
+</tbody>
+</table></div>
+<p>Leave the refractory state without an outgoing transition in the baseline. Color cells by state to follow the transitions during the run.</p>
+</section>
+
+<section id="results">
+<h2>2. Plot and interpret your results (15 pts)</h2>
+<p>Make two labeled plots. In the first, plot the number of cells in each of the four states over time on the same axes. In the second, plot total viral load over time. To get the total, sum the field over the whole lattice. The cell-level Mapper used for transitions computes a different quantity: the mean over one cell.</p>
+<p>Answer each question in two or three sentences in your repository's README. Use approximate times or counts from your plots.</p>
+<ol>
+<li><strong>What effect does the primed state have?</strong> The standard SIR model does not include a primed state. What effect does including it have on the dynamics in your simulation? <em>Hint:</em> Compare cell population and total viral load over time. Use the transition rules to explain any patterns you notice. You may run additional simulations with different transition rules to see how changing the primed state affects the dynamics.</li>
+<li><strong>When does total viral load peak?</strong> Compare the time of peak signal load with the time of peak emitting-cell count. Look at the viral load curve when the emitting count starts to fall. Is the signal still rising, leveling off, or falling? Use the balance between production and decay to explain what you see.</li>
+</ol>
+</section>
+
+<section id="graduate" class="grad">
+<h2 class="grad-label">Graduate students only</h2>
+<article class="problem">
+<h3>Recurring waves in viral load (10 pts)</h3>
+<p>Copy your baseline model. Use the same initial conditions, field parameters, and resting-to-primed, primed-to-emitting, and emitting-to-refractory rules. Add the following transition so that cells can return to the resting state and respond again.</p>
+<ol>
+<li>Under <code>Global</code>, define a <code>Constant</code> named <code>reset_delay</code> with value <strong>40</strong> Monte Carlo steps.</li>
+<li>Under the refractory cell type, add a <code>ChangeCellType</code> rule with <code>resting</code> as the destination and a time step of <code>1</code>. Set its condition to <code>time - state_entered_at &gt;= reset_delay</code>. The timer uses the entry time recorded by the emitting-to-refractory rule.</li>
+</ol>
+<p>Set the random seed to <code>42</code> and run for <strong>1,000 Monte Carlo steps</strong>. Plot all four cell-state counts over time in one figure and total viral load over time in a second figure.</p>
+<ol>
+<li><strong>Estimate the period.</strong> Identify consecutive peaks after the initial transient and report the average time between them. State which curve you used and the peak times you measured.</li>
+<li><strong>Test how to increase the period.</strong> Identify a parameter other than <code>reset_delay</code> that you expect to affect the period. Predict how you would change it to lengthen the period. Run the modified model with the same random seed, generate the same two plots, and estimate the period using the same method. Report the parameter values and both period estimates. Did your simulation support your prediction?</li>
+</ol>
+</article>
+</section>
+
+<section id="submission">
+<h2>Submit your work</h2>
+<p>List all group members' names and write your answers in <code>README.md</code>. Save the Morpheus model (<code>.xml</code>) and all required plots in the submitted repository. Graduate students should also include results for the modified model that generates recurrent dynamics. Simulation snapshots are optional, and you may include a simulation movie. Only one student per group needs to submit.</p>
+</section>
+</main>
+<footer>BME 603/606 · Computational Methods for Biological Modeling &amp; Simulation · Fall 2026</footer>
+</body>
+</html>
