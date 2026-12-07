@@ -241,6 +241,8 @@ export default function Home() {
                   <a className="status status-link" href={assignment.url}>
                     {assignment.dueDate ?? "View assignment"}
                   </a>
+                ) : assignment.dueDate ? (
+                  <span className="status">{assignment.dueDate}</span>
                 ) : (
                   <span className="status">Coming soon</span>
                 )}
