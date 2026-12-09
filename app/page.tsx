@@ -280,9 +280,13 @@ export default function Home() {
             </article>
             <article>
               <div>
-                <h3>Final Report</h3>
+                <h3>
+                  <a href="/assignments/final-project-report.html">Final Report</a>
+                </h3>
               </div>
-              <span className="status">Due Dec 16, 2026</span>
+              <a className="status status-link" href="/assignments/final-project-report.html">
+                Due Dec 16, 2026
+              </a>
             </article>
           </div>
         </section>
