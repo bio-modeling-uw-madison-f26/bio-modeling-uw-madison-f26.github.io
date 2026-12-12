@@ -190,6 +190,6 @@ export const assignments = [
     releaseDate: "December 5, 2026",
     description: "",
     dueDate: "Due Dec 16, 2026",
-    url: "",
+    url: "/assignments/assignment4.html",
   },
 ];
